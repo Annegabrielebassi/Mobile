@@ -13,7 +13,7 @@ export default function App() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Lista de Compras</Text>
+      <Text style={styles.title}>Lista de Comprass</Text>
       <InputProduct onAdd={addItem} />
       <ShoppingList items={items} />
     </View>
